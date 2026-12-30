@@ -1,0 +1,5 @@
+# Only needed for --bedrock mode / build_langchain_agent().
+# Mock mode and tests run on the standard library alone.
+langchain>=0.3
+langchain-aws>=0.2
+boto3>=1.34

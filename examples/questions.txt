@@ -1,0 +1,5 @@
+why is the api slow?
+is the worker healthy?
+show me api error logs
+cost of 10 instances?
+how do I fix high cpu on the api?
